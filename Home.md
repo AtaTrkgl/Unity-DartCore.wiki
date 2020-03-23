@@ -1,6 +1,6 @@
 # DartCore Wiki
 
-DartCore is a C# library for PC game development. It is splited into multiple libraries.
+   *DartCore* is a unity library for PC game development which aims to provide basic assets to speed up your game development. To use this package, you'll need to import the Assets/DartCore file into your project. *DartCore* is split into multiple namespaces for ease of use, each of them are documented bellow.
 
 DartCore consists of following namespaces:
 * [Localization](https://github.com/AtaTrkgl/Unity-DartCore/wiki/DartCore.Localization)

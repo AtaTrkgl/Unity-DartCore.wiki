@@ -1,5 +1,5 @@
 
-#### 1.1 Mathd.Average()
+#### 1.1. Mathd.Average()
 This function returns the arithmetic mean of a given array or list of *ints* or *floats* as a *float*.
 
 Example usage with an array:
@@ -16,7 +16,7 @@ float average = Mathd.Average(nums);
 Debug.Log(nums); // prints out 7
 ```
 
-#### 1.2 Mathd.UnitCirclePositionRadians()
+#### 1.2. Mathd.UnitCirclePositionRadians()
 This function takes two arguments, first one is the angle in radians and the second one is the radius with the default value of 1. Returns the position as a *Vector2*.
 
 Example Usage:
@@ -25,7 +25,7 @@ Vector2 position = Mathd.UnitCirclePositionRadians(Mathf.PI/3, 1f);
 Debug.Log(position); // prints out (0.86602540378, 0.5)
 ```
 
-#### 1.3 Mathd.UnitCirclePositionDegrees()
+#### 1.3. Mathd.UnitCirclePositionDegrees()
 This function functions same as the *Mathd.UnitCirclePositionRadians()*, however, it uses degrees instead of radians
 
 Example Usage:
@@ -34,7 +34,7 @@ Vector2 position = Mathd.UnitCirclePositionRadians(60f, 1f);
 Debug.Log(position); // prints out (0.86602540378, 0.5)
 ```
 
-#### 1.4 Mathd.RandomChance() 
+#### 1.4. Mathd.RandomChance() 
 This function takes two arguments, a numerator and a denominator. It will return true with a chance of numerator/denominator. The denominators default value is 100. 
 
 Example Usage 1:
@@ -52,7 +52,7 @@ else
     Debug.Log("You'll get this output two thirds of the time");
 ```
 
-#### 1.5 Mathd.RandomVector2()
+#### 1.5. Mathd.RandomVector2()
 This function will return a random normalized *Vector2*.
 
 Example Usage:
@@ -60,7 +60,7 @@ Example Usage:
 Vector2 randVec2 = Mathd.RandomVector2();
 ```
 
-#### 1.6 Mathd.RandomVector3()
+#### 1.6. Mathd.RandomVector3()
 This function will return a random normalized *Vector3*.
 
 Example Usage:
@@ -68,7 +68,7 @@ Example Usage:
 Vector3 randVec3 = Mathd.RandomVector3();
 ```
 
-#### 1.7 Mathd.RandomVector4()
+#### 1.7. Mathd.RandomVector4()
 This function will return a random normalized *Vector4*.
 
 Example Usage:
@@ -76,7 +76,7 @@ Example Usage:
 Vector4 randVec4 = Mathd.RandomVector4();
 ```
 
-#### 1.8 Mathd.IsInRange()
+#### 1.8. Mathd.IsInRange()
 This function will check if the given number is inside the provided bounds. It takes three arguments, the first one being the number and the other being the bounds. Order of the bounds does not matter, if they are equal to each other function will check if the number is equal to the bounds.
 
 Example Usage:
@@ -88,7 +88,7 @@ else
 // Out put is "5 is inside the given range"
 ```
 
-#### 2.1 InputUtilities.IsUsingController
+#### 2.1. InputUtilities.IsUsingController
 This function returns *true* if there is atleast on controller connected.
 
 Example Usage:
@@ -97,7 +97,7 @@ if(InputUtilities.IsUsingController())
     Debug.Log("Atleast 1 controller is connected!");
 ```
 
-#### 2.2 InputUtilities.GetControllers()
+#### 2.2. InputUtilities.GetControllers()
 This function returns a *Dictionary<ControllerType, int>* where each key is a controller type and the values are how many of the coresponding controller is connected.
 
 Example Usage:

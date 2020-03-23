@@ -1,6 +1,6 @@
 
 You can create the following UI widgets by right clicking on the hierarchy UI/DartCore.
-#### 2.1 ButtonPlus
+#### 1. ButtonPlus
 ButtonPlus functions same as the standart button of the Unity Engine. It has 2 extra features, a tooltip and sound effects.
 ![image of the ButtonPlus](https://imgur.com/OMbHuK8.png)
 Properties:
@@ -22,7 +22,7 @@ string desiredToolTip = "This is the desired tooltip text";
 GameObject.FindObjectOfType<ButtonPlus>().toolTip = desiredToolTip;
 ```
 
-#### 2.2 TogglePlus
+#### 2. TogglePlus
 TogglePlus functions same as the standart toggle of the Unity Engine with a lot of new customization options.
 ![image of the TogglePlus](https://imgur.com/GAwbhZV.png)
 Properties:
@@ -54,15 +54,15 @@ Example usage:
 float desiredTransitionDuration = .2f;
 GameObject.FindObjectOfType<TogglePlus>().fillTransitionDuration = desiredTransitionDuration;
 ```
-#### 2.3 Switch
+#### 3. Switch
 Not yet documented.
-#### 2.4 Linear Progress Bar
+#### 4. Linear Progress Bar
 Not yet documented.
-#### 2.5 Radial Progress Bar
+#### 5. Radial Progress Bar
 Not yet documented.
-#### 2.6 Tooltip
+#### 6. Tooltip
 Not yet documented.
-#### 2.7 Graph
+#### 7. Graph
 Not yet documented.
-#### 2.8 Draggable Window Container
+#### 8. Draggable Window Container
 Not yet documented.

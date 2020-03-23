@@ -5,3 +5,4 @@ DartCore consists of following libraries:
 
 * [UI](https://github.com/AtaTrkgl/Unity-DartCore/wiki/DartCore.UI)
 
+* [Utilities](https://github.com/AtaTrkgl/Unity-DartCore/wiki/Utilities)

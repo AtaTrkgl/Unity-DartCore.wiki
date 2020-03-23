@@ -1,6 +1,8 @@
-Welcome to the DartCore wiki!
+# DartCore Wiki
 
-DartCore consists of following libraries:
+DartCore is a C# library for PC game development. It is splited into multiple libraries.
+
+DartCore consists of following namespaces:
 * [Localization](https://github.com/AtaTrkgl/Unity-DartCore/wiki/DartCore.Localization)
 
 * [UI](https://github.com/AtaTrkgl/Unity-DartCore/wiki/DartCore.UI)

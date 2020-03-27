@@ -146,3 +146,24 @@ Example Usage:
 ``` C#
 Localizator.RefreshAll();
 ```
+
+#### 15. Localizator.OnLanguageChange
+This event is raised when the language is changed. This can be used to call a certain function on language change.
+
+Example Usage:
+``` C#
+private string value = "";
+private string key = "test_key";
+
+private void Start()
+{
+   UpdateValue();
+   // UpdateValue function will be called everytime the language is changed.
+   Localizator.OnLanguageChange += UpdateValue;
+}
+
+private void UpdateValue()
+{
+   value = Localizator.GetString(key);
+}
+```

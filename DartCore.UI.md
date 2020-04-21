@@ -2,7 +2,9 @@
 You can create the following UI widgets by right clicking on the hierarchy UI/DartCore.
 #### 1. ButtonPlus
 ButtonPlus functions same as the standart button of the Unity Engine. It has 2 extra features, a tooltip and sound effects.
+
 ![image of the ButtonPlus](https://imgur.com/OMbHuK8.png)
+
 Properties:
 1. **Tooltip**:
   * **Tooltip Text**: The text of the tooltip. If left blank, tooltip will be disabled.
@@ -24,7 +26,9 @@ GameObject.FindObjectOfType<ButtonPlus>().toolTip = desiredToolTip;
 
 #### 2. TogglePlus
 TogglePlus functions same as the standart toggle of the Unity Engine with a lot of new customization options.
+
 ![image of the TogglePlus](https://imgur.com/GAwbhZV.png)
+
 Properties:
 1. **Colors**:
   * **Normal Color**: Color of the background when not pressed or highligted.

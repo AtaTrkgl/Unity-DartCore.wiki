@@ -145,3 +145,16 @@ Debug.Log("Current Controller is: " + currentController.ToString());
 
 #### 2.5. InputUtilities.ControllerKey
 This enum contains all the controller keys in a unified fashion. Like *ControllerKey.TopButton* which is Y on a XBox Controller and Triangle on a Dualshock.
+
+#### 3.1. EditorScriptingUtils.HorizontalLine
+This method will draw a horizontal line to the inspector, it takes two arguments, first one being the height with the default value of *1f* and the second one being the color with the default value of *new Color(.7f, .7f, .7f, 1f)*.
+
+#### 3.2 EditorScriptingUtils.BeginCenter & EditorScriptingUtils.EndCenter
+These two methods need each other to work. any *GUILayout* inbetween will be centered horizontally.
+
+Example Usage:
+``` C#
+EditorScriptingUtils.BeginCenter();
+GUILayout.Label("This label is centered horizontally");
+EditorScriptingUtils.EndCenter();
+```

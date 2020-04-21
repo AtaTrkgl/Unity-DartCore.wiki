@@ -88,6 +88,26 @@ else
 // Out put is "5 is inside the given range"
 ```
 
+#### 1.9. Mathd.SumList
+This function will return the sum of the elements of the given list. It has two overrides, it can take in both a *List<int>* & *List<float>*. Will return a float
+
+Example Usage:
+``` C#
+List<int> killsPerSession = new List<int>(){3, 5, 15, 1, 0, 5};
+float totalKills = Mathd.SumList(killsPerSession);
+Debug.Log("Total Kills: " + totalKills.ToString()); 
+```
+
+#### 1.10. Mathd.SumArray
+Same as the 1.9 but takes an array, has two overrides which are *float[]* & *int[]*.
+
+Example Usage:
+``` C#
+int[] killsPerSession = new int[]{3, 5, 15, 1, 0, 5};
+float totalKills = Mathd.SumArray(killsPerSession);
+Debug.Log("Total Kills: " + totalKills.ToString()); 
+```
+
 #### 2.1. InputUtilities.IsUsingController
 This function returns *true* if there is atleast on controller connected.
 
@@ -97,10 +117,31 @@ if(InputUtilities.IsUsingController())
     Debug.Log("Atleast 1 controller is connected!");
 ```
 
-#### 2.2. InputUtilities.GetControllers()
+#### 2.2. InputUtilities.GetControllers
 This function returns a *Dictionary<ControllerType, int>* where each key is a controller type and the values are how many of the coresponding controller is connected.
 
 Example Usage:
 ``` C#
 Debug.Log($"there are {InputUtilities.GetControllers()[ControllerType.Dualshock4]} ps4 controlleres connected.");
 ```
+
+#### 2.3. InputUtilities.GetMainController
+This function will return a *ControllerType object*, which is the main controller.
+
+Example Usage:
+``` C#
+ControllerType currentController = InputUtilities.GetMainController();
+Debug.Log("Current Controller is: " + currentController.ToString());
+```
+
+#### 2.4. InputUtilities.ControllerType
+This enum contains all the controllers this class will use.
+
+Example Usage:
+``` C#
+ControllerType currentController = InputUtilities.GetMainController();
+Debug.Log("Current Controller is: " + currentController.ToString());
+```
+
+#### 2.5. InputUtilities.ControllerKey
+This enum contains all the controller keys in a unified fashion. Like *ControllerKey.TopButton* which is Y on a XBox Controller and Triangle on a Dualshock.

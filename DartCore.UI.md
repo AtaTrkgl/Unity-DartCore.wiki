@@ -68,3 +68,9 @@ Not yet documented.
 Not yet documented.
 #### 7. Draggable Window Container
 Not yet documented.
+#### 8. Draggable Window
+Not yet documented.
+#### 9. Hyperlink
+Not yet documented.
+#### 10. Input Visualizer
+Not yet documented.

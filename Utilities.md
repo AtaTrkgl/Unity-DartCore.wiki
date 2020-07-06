@@ -160,12 +160,12 @@ EditorScriptingUtils.EndCenter();
 ```
 
 #### 4.1. SaveUtilities.SaveValue
-This method allows you to save any serializable value using the `BinaryFormater` class. It takes the file name as a `string` and the value as an `object`.
+This method allows you to save any serializable value using the `BinaryFormater` class. It takes the file name as a `string` and the value as a generic type.
 
 Example Usage 1:
 ``` C#
 int highScore = 136;
-SaveUtilities.SaveValue("high_score", highScore);
+SaveUtilities.SaveValue<int>("high_score", highScore);
 ```
 Even though you can use this function for basic values, what makes it useful is how good it can store bigger data like a struct.
 
@@ -186,19 +186,19 @@ private void Start()
      playerName = "Player 1"
    };
 
-   SaveUtilities.SaveValue("player_data", playerData );
+   SaveUtilities.SaveValue<PlayerData>("player_data", playerData);
 }
 ```
 
-#### 4.2. SaveUtilities.GetValue
-This method allows you to access a value saved via the `SaveValue()` method. It returns an `object` and takes the fileName as a `string` and the default value as an `object`.
+#### 4.2. SaveUtilities.ReadValue
+This method allows you to access a value saved via the `SaveValue()` method. It returns a generic type object and takes the fileName as a `string` and the default value as a generic.
 
 Example Usage 1:
 ``` C#
 // These values were saved via the SaveValue() method
-int highScore = (int) SaveUtilities.GetValue("high_score", 10);
+int highScore = SaveUtilities.GetValue<int>("high_score", 10);
 
-PlayerData playerData = (PlayerData ) SaveUtilities.GetValue("high_score", new PlayerData());
+PlayerData playerData = SaveUtilities.GetValue<PlayerData>("high_score", new PlayerData());
 ```
 
 #### 4.3. SaveUtilities.ClearValue

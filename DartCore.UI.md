@@ -60,13 +60,11 @@ GameObject.FindObjectOfType<TogglePlus>().fillTransitionDuration = desiredTransi
 ```
 #### 3. Switch
 Not yet documented.
-#### 4. Linear Progress Bar
+#### 4. Progress Bar
 Not yet documented.
-#### 5. Radial Progress Bar
+#### 5. Tooltip
 Not yet documented.
-#### 6. Tooltip
+#### 6. Graph
 Not yet documented.
-#### 7. Graph
-Not yet documented.
-#### 8. Draggable Window Container
+#### 7. Draggable Window Container
 Not yet documented.

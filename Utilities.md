@@ -108,6 +108,29 @@ float totalKills = MathUtilities.SumArray(killsPerSession);
 Debug.Log("Total Kills: " + totalKills.ToString()); 
 ```
 
+#### 1.11. MathUtilities.AbsVec
+Uses `Mathf.Abs` on every axis of the given `Vector`. Can be used with `Vector2`, `Vector3` and `Vector4`.
+
+Example Usage:
+``` C#
+var vec = new Vector3(-3, 7, 0);
+Debug.Log(MathUtilities.AbsVec(vec));
+
+// Output: (3.0, 7.0, 0.0)
+```
+
+#### 1.12. MathUtilities.Direction
+Returns the direction, as a normalized `Vector3`.
+
+``` C#
+var start = new Vector3(0, 0, 0);
+var target = new Vector3(3, 4, 0);
+
+Debug.Log(MathUtilities.Direction(start, target));
+
+// Output: (0.6, 0.8, 0.0)
+```
+
 #### 2.1. InputUtilities.IsUsingController
 This function returns `true` if there is atleast on controller connected.
 

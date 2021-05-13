@@ -170,3 +170,16 @@ private void UpdateValue()
    value = Localizator.GetString(key);
 }
 ```
+
+
+#### 3.14 Localizator.GetStringWithFallBackLanguage()
+This function works same as the `GetString()` method, however, if a localization is not available it will try to get the localization from the provided fallback language. If that's not available too, it will return a error message or an empty string depending on the parameter `GetString()`
+
+Example Usage for getting the value of the *"test_key"* key in the current language:
+``` C#
+string value = Localization.GetStringWithFallBackLanguage(test_key, SystemLanguage.English, returnErrorString: true);
+// If the current language is Turkish and there exist a localized value for the test_key in Turkish
+// value will be set to the Turkish value of the test_key
+// If it doesn't exist it will be set to the English value of the test_key
+// If that doesn't exists either it will be set to the localization error key in the Turkish Language.
+```

@@ -1,31 +1,31 @@
 
 
 ### 1. Adding and Removing Language Files
-To manage the languages, click "DartCore/Localization/Add or Remove Languages" from the toolbar
+To manage the languages, click "DartCore/Localization/Language File Manager" from the toolbar
 
-![image of the toolbar](https://imgur.com/2Ou4wWZ.png) 
+![image of the toolbar](https://i.imgur.com/xk56edM.png) 
 
-After pressing it, the "*Language File Manager*" will pop up. From there, you can press on the language buttons of your choice to remove it. The section bellow the current languages allows you to add new languages to your project easly. There are 4 fields to fill to create a add a new language.
-1. "Language to add" : Language to add
-2. "File Name" : Name of the file where the data will be stored (don't specify the extention like .txt or .csv
-3. "Language Name" : The name of the language in that language (Deutch for German, Türkçe for Turkish)
-4. "Language Error Message" : The error message in that language in case something goes wrong
+After pressing it, the "*Language File Manager*" will pop up. From there, you can manage the languages. The section bellow the current languages allows you to add new languages to your project easly. There are 4 fields to fill to create a new language.
+1. "Language to add" : Language to add.
+2. "File Name" : Name of the file where the data will be stored like "en" or "tr". (don't specify the extention like .txt or .csv)
+3. "Language Name" : The name of the language in that language. (Deutch for German, Türkçe for Turkish)
+4. "Language Error Message" : The error message in that language in case something goes wrong.
 
-![image of the Language File Manager](https://imgur.com/KXi8VY1.png)
+![image of the Language File Manager](https://i.imgur.com/y9goqbW.png)
 
 
 ### 2. Adding, Removing and Editing Keys
 To add, remove or edit keys we need to access the *Key Editor* window. for that click "DartCore/Localization/Key Editor" from the toolbar
 
-![image of the toolbar](https://imgur.com/2Ou4wWZ.png) 
+![image of the toolbar](https://i.imgur.com/fNGYoWP.png) 
 
-When you first open the *Key Editor* you'll get a screen with a text area and a button, in that text area you can either write a new key and press the *"Add new Key"* button or search for an existing key and edit its values.
+After opening the *Key Editor* you can either search for a key to edit or create a new key by typing its name and then clicking the "Add New Key" button. If you are editing a key, the changes that are not saved in a language will be written in red, don't forget to click the "Update Values" button to save them.
 
-![image of the Key Editor](https://imgur.com/jVWKD0t.png)
+![image of the Key Editor](https://i.imgur.com/HlSXNjO.png)
 
-To check which keys have been localized you can open the *"Key Browser"* via "DartCore/Localization/Key Browser". There you can search for keys and see which ones localized to which languages. Green means localized, while red means the opposite.
+To check which keys have been localized you can open the *"Key Browser"* via "DartCore/Localization/Key Browser". There you can search for keys and see which ones localized to which languages. Green means localized, while red means the opposite. Clicking on a key will open it in the *Key Editor*.
 
-![image of the Key Browser](https://imgur.com/GYHeYpL.png)
+![image of the Key Browser](https://i.imgur.com/m2x8TYX.png)
 
 
 ### 3. Scripting
@@ -54,6 +54,7 @@ getting the same value in French:
 ``` C#
 string value = Localization.GetString(test_key, SystemLanguage.French);
 ```
+
 
 #### 3.3 Localizator.UpdateLanguage()
 This function is used for changing the current language. It takes one argument which is the desired language. If that language is available it will return *true* and change the language, however, if the language is not available, it will return *false*.

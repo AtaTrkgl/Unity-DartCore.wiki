@@ -28,9 +28,15 @@ To check which keys have been localized you can open the *"Key Browser"* via "Da
 ![image of the Key Browser](https://i.imgur.com/m2x8TYX.png)
 
 
-### 3. Scripting
+### 3. Language Updater
 
-#### 3.1 Localizator.GetCurrentLanguage()
+By adding the *LanguageUpdater* component to a *TextMeshPro* Text, you can localize it's text. You can also add prefixes & suffixes to the text. For example if you want to have a label before the health displayer and you want to use a semicolon, you can use a key called "health" which will localize to "Health" and then add ":" as a suffix, this will result in "Health:".
+
+![image of the LanguageUpdater](https://i.imgur.com/DDjINmf.png)
+
+### 4. Scripting
+
+#### 4.1 Localizator.GetCurrentLanguage()
 This function returns the current language.
 
 Example Usage:
@@ -39,7 +45,7 @@ SystemLanguage currentLanguage = Localization.GetCurrentLanguage();
 ```
 
 
-#### 3.2 Localizator.GetString()
+#### 4.2 Localizator.GetString()
 This function is used for getting the localized value of a given key. It has 2 overloads:
 - `GetString(string key, bool returnErrorString = true)`
 - `GetString(string key, SystemLanguage language, bool returnErrorString = true)`
@@ -56,7 +62,7 @@ string value = Localization.GetString(test_key, SystemLanguage.French);
 ```
 
 
-#### 3.3 Localizator.UpdateLanguage()
+#### 4.3 Localizator.UpdateLanguage()
 This function is used for changing the current language. It takes one argument which is the desired language. If that language is available it will return *true* and change the language, however, if the language is not available, it will return *false*.
 
 Example Usage for changing the language to Turkish:
@@ -64,7 +70,7 @@ Example Usage for changing the language to Turkish:
 Localizator.UpdateLanguage(SystemLanguage.Turkish);
 ```
 
-#### 3.4 Localizator.SetLanguageAccordingToSystem()
+#### 4.4 Localizator.SetLanguageAccordingToSystem()
 This function will set the current language to the systems language if it is available.
 
 Example Usage:
@@ -73,7 +79,7 @@ Localizator.SetLanguageAccordingToSystem();
 ```
 
 
-#### 3.5 Localizator.GetAvailableLanguages()
+#### 4.5 Localizator.GetAvailableLanguages()
 This function returns and array of *SystemLanguage*s which contains the languages available for use.
 
 Example Usage:
@@ -81,7 +87,7 @@ Example Usage:
 SystemLanguage[] languages = Localizator.GetAvailableLanguages();
 ```
 
-#### 3.6 Localizator.GetLanguageCount()
+#### 4.6 Localizator.GetLanguageCount()
 This function returns the number of languages available for use.
 
 Example Usage:
@@ -97,7 +103,7 @@ else
 //Output is Yes
 ```
 
-#### 3.7 Localizator.GetCurrentLanguageFiles()
+#### 4.7 Localizator.GetCurrentLanguageFiles()
 This function returns a *string* array that contains the names of the current languages' file names.
 
 Example Usage:
@@ -105,7 +111,7 @@ Example Usage:
 string[] currentLanguageFiles = Localizator.GetCurrentLanguageFiles();
 ```
 
-#### 3.8 Localizator.DoesContainKey()
+#### 4.8 Localizator.DoesContainKey()
 This function returns a *boolean* which will be *true* if the key file contains the given key, it will return *false* otherwise.
 
 Example Usage:
@@ -113,7 +119,7 @@ Example Usage:
 bool doesContainTestKey = Localizator.DoesContainKey("test_key");
 ```
 
-#### 3.9 Localizator.GetKeys()
+#### 4.9 Localizator.GetKeys()
 This function returns *string* array which contains every key available.
 
 Example Usage:
@@ -121,7 +127,7 @@ Example Usage:
 string[] keys = Localizator.GetKeys();
 ```
 
-#### 3.10 Localizator.CreateLanguage()
+#### 4.10 Localizator.CreateLanguage()
 This function is used for creating a new language file. It should be used in editor, not in game. It is strongly recommended to use the method showed in the **1.1** section to add a new language. However, if you need to add a new language programmatically you can use this function. The function itself takes 4 arguments with the following order:
 1. "language" : Language to add
 2. "fileName" : Name of the file where the data will be stored (don't specify the extention like .txt or .csv
@@ -133,7 +139,7 @@ Example Usage:
 Localizator.CreateLanguage(SystemLanguage.English, "en", "English","Localization Error");
 ```
 
-#### 3.11 Localizator.RemoveLanguage()
+#### 4.11 Localizator.RemoveLanguage()
 This function is used for creating a new language file. It should be used in editor, not in game. It is strongly recommended to use the method showed in the **1.1** section to add a new language. However, if you need to add a new language programmatically you can use this function. The function itself takes 1 argument:
 1. "language" : Language to remove
 
@@ -142,7 +148,7 @@ Example Usage:
 Localizator.RemoveLanguage(SystemLanguage.English);
 ```
 
-#### 3.12 Localizator.RefreshAll()
+#### 4.12 Localizator.RefreshAll()
 This function refreshes all references to key and language files. After editing the files, this function is required for everything to work correctly.
 
 Example Usage:
@@ -150,7 +156,7 @@ Example Usage:
 Localizator.RefreshAll();
 ```
 
-#### 3.13 Localizator.OnLanguageChange
+#### 4.13 Localizator.OnLanguageChange
 This event is raised when the language is changed. This can be used to call a certain function on language change.
 
 Example Usage:
@@ -171,8 +177,7 @@ private void UpdateValue()
 }
 ```
 
-
-#### 3.14 Localizator.GetStringWithFallBackLanguage()
+#### 4.14 Localizator.GetStringWithFallBackLanguage()
 This function works same as the `GetString()` method, however, if a localization is not available it will try to get the localization from the provided fallback language. If that's not available too, it will return a error message or an empty string depending on the parameter `GetString()`
 
 Example Usage for getting the value of the *"test_key"* key in the current language:
@@ -183,3 +188,16 @@ string value = Localization.GetStringWithFallBackLanguage(test_key, SystemLangua
 // If it doesn't exist it will be set to the English value of the test_key
 // If that doesn't exists either it will be set to the localization error key in the Turkish Language.
 ```
+
+#### 4.15 Localizator.LocalizedKey Attribute
+By adding the `[LocalizedKey]` attribute to a string, the string will be displayed in the inspector as a key. It will show if the key entered exists, it will also have a button to edit the entered key.
+
+Example Usage:
+``` C#
+[LocalizedKey] public string nameKey;
+[LocalizedKey] public string descriptionKey;
+```
+
+How it looks:
+
+![image of the localizedKey attribute](https://i.imgur.com/UMqXLL5.png)
